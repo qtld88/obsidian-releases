@@ -87057,5 +87057,12 @@
     "author": "vdbma",
     "description": "A plugin to use grammalecte within obsidian that was not vibecoded. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "vdbma/grammalecte-obsidian"
+  },
+  {
+    "id": "app-inventory",
+    "name": "Application Inventory",
+    "author": "qtld",
+    "description": "Sync your installed applications to Obsidian notes with AI-powered metadata",
+    "repo": "qtld88/App-Scanner-for-Obsidian"
   }
 ]
